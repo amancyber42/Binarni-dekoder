@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Binarni Dekoder & Encoder</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="grid-container">
+            <header>
+                <img id="header-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Javascript_Logo.png"
+                    alt="JavaScript logo" />
+                    <p>Binarni Dekoder & Encoder</p>
+            </header>
+
+            <form>
+                <h1>Binarni Dekoder & Encoder</h1>
+                
+                <!-- Dekodiranje: Binarno u tekst -->
+                <div class="input-section">
+                    <h2>Dekodiranje (Binarno → Tekst)</h2>
+                    <input
+                        type="text"
+                        id="binary-message"
+                        placeholder="Unesite binarnu poruku ovdje"
+                    />
+                    <input
+                        type="button"
+                        id="decode-btn"
+                        value="Dekodiraj"
+                    />
+                    <p id="decoded-message"></p>
+                </div>
+
+                <!-- Encodiranje: Tekst u binarno -->
+                <div class="input-section">
+                    <h2>Encodiranje (Tekst → Binarno)</h2>
+                    <input
+                        type="text"
+                        id="text-message"
+                        placeholder="Unesite tekst za pretvorbu u binarno"
+                    />
+                    <input
+                        type="button"
+                        id="encode-btn"
+                        value="Encodiraj"
+                    />
+                    <p id="encoded-message"></p>
+                </div>
+
+                <a href="https://en.wikipedia.org/wiki/ASCII" target="_blank" rel="noopener">ASCII - Američki standardni kod za razmjenu informacija</a>
+            </form>
+
+            <footer>
+                <p>© Developer Krunoslav Jakušić</p>
+            </footer>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
